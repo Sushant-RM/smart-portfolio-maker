@@ -1,0 +1,9 @@
+node_modules/
+dashboard/node_modules/
+dashboard/build/
+
+.env
+portfolio.pdf
+portfolio.docx
+
+Generated_Porfolios/
